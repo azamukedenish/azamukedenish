@@ -1,7 +1,5 @@
 - 👋 Hi, I’m @azamukedenish
-- 👀 I’m interested in AI in Finance
-- 🌱 I’m currently learning and building a synthetic data simulator for mobile money transactions from sub-Saharan Africa
-- 💞️ I’m looking to collaborate on AI for Financial Services
+- 👀 I’m interested in AI Safety
 - 📫 How to reach me: dazamuke@acm.org
 
 <!---
